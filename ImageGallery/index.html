@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMIÈRE | The Art of Seeing</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page-loader" id="pageLoader">
+    <span>L.</span>
+  </div>
+
+  <header class="navbar">
+    <a href="#" class="logo">LUMIÈRE<span>.</span></a>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#gallery">Collection</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <a href="#gallery" class="nav-button">Explore Gallery <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">
+          <span class="eyebrow-line"></span>
+          THE ART OF VISUAL STORYTELLING
+        </div>
+
+        <h1>Every frame<br>holds a <em>feeling.</em></h1>
+
+        <p>
+          A curated collection of moments, places and perspectives
+          captured through the beauty of photography.
+        </p>
+
+        <a href="#gallery" class="gold-button">
+          Discover the Collection <span>↗</span>
+        </a>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200"
+            alt="Beautiful mountain landscape"
+          >
+          <div class="hero-image-label">
+            <span>01 / FEATURED STORY</span>
+            <span>THE QUIET ESCAPE</span>
+          </div>
+        </div>
+
+        <div class="floating-note">
+          <span class="note-star">✳</span>
+          <span>Curated with<br>intention.</span>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>SCROLL TO EXPLORE</span>
+        <span class="scroll-line"></span>
+        <span>EST. 2026</span>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-heading">
+        <div>
+          <span class="section-label">THE COLLECTION / 001</span>
+          <h2>Visual <em>stories.</em></h2>
+        </div>
+        <p>Explore the world through<br>a different perspective.</p>
+      </div>
+
+      <div class="gallery-toolbar">
+        <div class="filters" id="filters">
+          <button class="filter-btn active" data-filter="all">All Works</button>
+          <button class="filter-btn" data-filter="nature">Nature</button>
+          <button class="filter-btn" data-filter="architecture">Architecture</button>
+          <button class="filter-btn" data-filter="travel">Travel</button>
+          <button class="filter-btn" data-filter="portrait">Portraits</button>
+        </div>
+
+        <div class="search-box">
+          <span>⌕</span>
+          <input type="text" id="searchInput" placeholder="Search collection...">
+        </div>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+
+        <article class="gallery-card tall" data-category="nature" data-title="Into the Wild">
+          <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=900" alt="Forest landscape">
+          <div class="card-overlay">
+            <span>NATURE / 01</span>
+            <h3>Into the Wild</h3>
+            <span class="view-link">VIEW IMAGE ↗</span>
+          </div>
+        </article>
+
+        <article class="gallery-card" data-category="architecture" data-title="Modern Geometry">
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=900" alt="Modern architecture">
+          <div class="card-overlay">
+            <span>ARCHITECTURE / 02</span>
+            <h3>Modern Geometry</h3>
+            <span class="view-link">VIEW IMAGE ↗</span>
+          </div>
+        </article>
+
+        <article class="gallery-card" data-category="travel" data-title="Golden Horizons">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Travel landscape">
+          <div class="card-overlay">
+            <span>TRAVEL / 03</span>
+            <h3>Golden Horizons</h3>
+            <span class="view-link">VIEW IMAGE ↗</span>
+          </div>
+        </article>
+
+        <article class="gallery-card wide" data-category="nature" data-title="Ocean Whispers">
+          <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=1200" alt="Ocean waves">
+          <div class="card-overlay">
+            <span>NATURE / 04</span>
+            <h3>Ocean Whispers</h3>
+            <span class="view-link">VIEW IMAGE ↗</span>
+          </div>
+        </article>
+
+        <article class="gallery-card" data-category="portrait" data-title="Quiet Confidence">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=900" alt="Portrait photography">
+          <div class="card-overlay">
+            <span>PORTRAIT / 05</span>
+            <h3>Quiet Confidence</h3>
+            <span class="view-link">VIEW IMAGE ↗</span>
+          </div>
+        </article>
+
+        <article class="gallery-card tall" data-category="travel" data-title="The Open Road">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900" alt="Mountain travel">
+          <div class="card-overlay">
+            <span>TRAVEL / 06</span>
+            <h3>The Open Road</h3>
+            <span class="view-link">VIEW IMAGE ↗</span>
+          </div>
+        </article>
+
+        <article class="gallery-card" data-category="architecture" data-title="Urban Silence">
+          <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=900" alt="Urban architecture">
+          <div class="card-overlay">
+            <span>ARCHITECTURE / 07</span>
+            <h3>Urban Silence</h3>
+            <span class="view-link">VIEW IMAGE ↗</span>
+          </div>
+        </article>
+
+        <article class="gallery-card" data-category="nature" data-title="Morning Light">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=900" alt="Morning landscape">
+          <div class="card-overlay">
+            <span>NATURE / 08</span>
+            <h3>Morning Light</h3>
+            <span class="view-link">VIEW IMAGE ↗</span>
+          </div>
+        </article>
+
+        <article class="gallery-card wide" data-category="portrait" data-title="Beyond the Frame">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=1200" alt="Portrait of a man">
+          <div class="card-overlay">
+            <span>PORTRAIT / 09</span>
+            <h3>Beyond the Frame</h3>
+            <span class="view-link">VIEW IMAGE ↗</span>
+          </div>
+        </article>
+
+        <article class="gallery-card" data-category="travel" data-title="Desert Dreams">
+          <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=900" alt="Desert landscape">
+          <div class="card-overlay">
+            <span>TRAVEL / 10</span>
+            <h3>Desert Dreams</h3>
+            <span class="view-link">VIEW IMAGE ↗</span>
+          </div>
+        </article>
+
+        <article class="gallery-card" data-category="architecture" data-title="Lines of Luxury">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900" alt="Luxury interior">
+          <div class="card-overlay">
+            <span>ARCHITECTURE / 11</span>
+            <h3>Lines of Luxury</h3>
+            <span class="view-link">VIEW IMAGE ↗</span>
+          </div>
+        </article>
+
+        <article class="gallery-card tall" data-category="nature" data-title="Into the Blue">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=900" alt="Nature scenery">
+          <div class="card-overlay">
+            <span>NATURE / 12</span>
+            <h3>Into the Blue</h3>
+            <span class="view-link">VIEW IMAGE ↗</span>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-results" id="noResults">No images found. Try another search.</p>
+
+      <div class="gallery-footer">
+        <span>12 VISUAL STORIES</span>
+        <span>END OF COLLECTION ✳</span>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-symbol">L.</div>
+      <div class="about-content">
+        <span class="section-label">OUR PHILOSOPHY</span>
+        <h2>Beauty lives in<br>the <em>details.</em></h2>
+        <p>
+          LUMIÈRE is a visual space dedicated to photography,
+          creativity and the little details that make ordinary
+          moments extraordinary.
+        </p>
+      </div>
+      <div class="about-side">
+        <span>SEE DIFFERENTLY.</span>
+        <span>FEEL DEEPLY.</span>
+        <span>REMEMBER FOREVER.</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="logo">LUMIÈRE<span>.</span></a>
+    <p>© 2026 LUMIÈRE. ALL RIGHTS RESERVED.</p>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="closeLightbox" aria-label="Close">✕</button>
+    <button class="lightbox-nav prev" id="prevBtn" aria-label="Previous image">←</button>
+
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImage">
+      <div class="lightbox-caption">
+        <div>
+          <span id="lightboxCategory"></span>
+          <h3 id="lightboxTitle"></h3>
+        </div>
+        <span id="lightboxCounter"></span>
+      </div>
+    </div>
+
+    <button class="lightbox-nav next" id="nextBtn" aria-label="Next image">→</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

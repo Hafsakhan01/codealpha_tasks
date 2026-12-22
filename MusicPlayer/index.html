@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SONORA | Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <main class="app">
+
+        <header class="navbar">
+            <a href="#" class="logo"><span>♫</span> SONORA</a>
+            <div class="nav-tag">YOUR PERSONAL MUSIC SPACE</div>
+            <label for="fileInput" class="upload-btn">＋ Add Music</label>
+            <input type="file" id="fileInput" accept="audio/*" multiple hidden>
+        </header>
+
+        <section class="intro">
+            <p class="eyebrow">SOUND. MOOD. MOMENT.</p>
+            <h1>Feel every <span>beat.</span></h1>
+            <p class="intro-text">Your music, your world. A little escape in every song.</p>
+        </section>
+
+        <section class="player-layout">
+
+            <div class="player-card">
+                <div class="cover-area">
+                    <div class="cover-art" id="coverArt">
+                        <div class="cover-ring"></div>
+                        <div class="cover-symbol">♫</div>
+                        <span class="cover-caption">SONORA · SOUND COLLECTION</span>
+                    </div>
+                </div>
+
+                <div class="song-info">
+                    <div>
+                        <p class="now-playing">NOW PLAYING</p>
+                        <h2 id="songTitle">No song selected</h2>
+                        <p id="artistName">Add your favourite music</p>
+                    </div>
+                    <span class="music-note">♫</span>
+                </div>
+
+                <div class="progress-section">
+                    <input type="range" id="progress" min="0" max="100" value="0">
+                    <div class="time-row">
+                        <span id="currentTime">0:00</span>
+                        <span id="duration">0:00</span>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <button id="shuffleBtn" class="side-control" title="Shuffle">⤨</button>
+                    <button id="prevBtn" class="side-control" title="Previous">|◀</button>
+                    <button id="playBtn" class="play-btn" title="Play">▶</button>
+                    <button id="nextBtn" class="side-control" title="Next">▶|</button>
+                    <button id="repeatBtn" class="side-control" title="Repeat">↻</button>
+                </div>
+
+                <div class="volume-row">
+                    <span>♪</span>
+                    <input type="range" id="volume" min="0" max="1" step="0.01" value="0.8">
+                    <span class="volume-label">VOLUME</span>
+                </div>
+
+                <audio id="audio"></audio>
+            </div>
+
+            <aside class="playlist-card">
+                <div class="playlist-header">
+                    <div>
+                        <p class="eyebrow">YOUR COLLECTION</p>
+                        <h2>My Playlist</h2>
+                    </div>
+                    <span class="track-count" id="trackCount">0 TRACKS</span>
+                </div>
+
+                <div class="playlist-empty" id="emptyState">
+                    <span>♫</span>
+                    <h3>Your playlist is waiting</h3>
+                    <p>Add MP3 files to start your music journey.</p>
+                    <label for="fileInput" class="empty-upload">＋ Upload Songs</label>
+                </div>
+
+                <div class="track-list" id="trackList"></div>
+
+                <div class="playlist-footer">
+                    <span>MADE FOR YOUR MOMENTS</span>
+                    <span>SONORA © 2026</span>
+                </div>
+            </aside>
+
+        </section>
+
+        <footer class="footer">
+            <span>DESIGNED TO SOUND DIFFERENT.</span>
+            <span>SONORA MUSIC EXPERIENCE</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

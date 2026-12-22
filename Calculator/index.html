@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÉLITE | Premium Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-glow"></div>
+
+    <main class="calculator-wrapper">
+
+        <header class="top-bar">
+            <div class="brand">
+                <span class="brand-icon">✦</span>
+                <span>ÉLITE</span>
+            </div>
+
+            <div class="top-actions">
+                <span class="edition">SMART CALCULATOR</span>
+                <button class="theme-toggle" id="themeToggle"
+                        type="button" aria-label="Switch to light mode"
+                        title="Switch theme">
+                    ☀
+                </button>
+            </div>
+        </header>
+
+        <section class="calculator">
+
+            <div class="calculator-heading">
+                <div>
+                    <p class="eyebrow">PRECISION IN EVERY NUMBER</p>
+                    <h1>Calculator<span>.</span></h1>
+                </div>
+                <div class="status-dot"></div>
+            </div>
+
+            <div class="display">
+                <div class="previous" id="previous"></div>
+                <div class="current" id="current">0</div>
+            </div>
+
+            <div class="keypad">
+                <button class="key function" data-action="clear">AC</button>
+                <button class="key function" data-action="delete">DEL</button>
+                <button class="key function" data-action="percent">%</button>
+                <button class="key operator" data-operator="÷">÷</button>
+
+                <button class="key" data-number="7">7</button>
+                <button class="key" data-number="8">8</button>
+                <button class="key" data-number="9">9</button>
+                <button class="key operator" data-operator="×">×</button>
+
+                <button class="key" data-number="4">4</button>
+                <button class="key" data-number="5">5</button>
+                <button class="key" data-number="6">6</button>
+                <button class="key operator" data-operator="−">−</button>
+
+                <button class="key" data-number="1">1</button>
+                <button class="key" data-number="2">2</button>
+                <button class="key" data-number="3">3</button>
+                <button class="key operator" data-operator="+">+</button>
+
+                <button class="key function" data-action="sign">+/−</button>
+                <button class="key" data-number="0">0</button>
+                <button class="key" data-number=".">.</button>
+                <button class="key equals" data-action="equals">=</button>
+            </div>
+
+            <p class="keyboard-note">
+                ⌨ Keyboard supported · Enter to calculate
+            </p>
+
+            <!-- Calculation History -->
+            <div class="history-section">
+                <div class="history-heading">
+                    <h2>Calculation History</h2>
+                    <button id="clearHistory" class="clear-history"
+                            type="button">Clear</button>
+                </div>
+
+                <div id="historyList" class="history-list">
+                    <p class="empty-history">Your calculations will appear here.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <footer>
+            <span>DESIGNED WITH PRECISION</span>
+            <span>© 2026 ÉLITE</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
